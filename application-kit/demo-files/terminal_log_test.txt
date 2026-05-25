@@ -1,0 +1,26 @@
+=============================================
+  SYSTEM TEST — 2026-05-25
+=============================================
+
+[1/4] Checking dependencies...
+✅ openai 2.37.0
+✅ requests 2.31.0
+✅ python 3.12.3
+
+[2/4] Fetching live data from CoinGecko...
+🔍 Fetching: bitcoin...
+✅ BTC: $77,296 (+0.81%)
+   Volume: $24.45B | Market Cap: $1.55T
+
+[3/4] Testing MiMo API connection...
+✅ API endpoint reachable: https://api.xiaomimimo.com/v1
+✅ Model available: mimo-v2.5-pro
+
+[4/4] Testing Telegram delivery...
+✅ Bot token configured
+✅ Chat ID verified
+
+=============================================
+  ✅ ALL SYSTEMS GO
+  Next cron: 0 */6 * * *
+=============================================

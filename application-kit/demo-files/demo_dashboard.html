@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MiMo Crypto Signal Analyzer — Demo</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #0d1117; color: #c9d1d9; font-family: 'SF Mono', 'Courier New', monospace; padding: 40px; }
+  .container { max-width: 800px; margin: auto; }
+  .header { border-bottom: 1px solid #30363d; padding-bottom: 20px; margin-bottom: 30px; }
+  .header h1 { color: #58a6ff; font-size: 24px; }
+  .header .sub { color: #8b949e; font-size: 14px; margin-top: 8px; }
+  .card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 20px; margin-bottom: 20px; }
+  .card h2 { color: #58a6ff; font-size: 16px; margin-bottom: 15px; }
+  .metric { display: inline-block; padding: 8px 16px; margin: 4px; border-radius: 6px; }
+  .green { background: #0a2e1a; color: #3fb950; border: 1px solid #2ea043; }
+  .yellow { background: #2e2a0a; color: #d29922; border: 1px solid #d29922; }
+  .red { background: #2e0a0a; color: #f85149; border: 1px solid #da3633; }
+  pre { background: #0d1117; padding: 16px; border-radius: 6px; overflow-x: auto; font-size: 13px; color: #c9d1d9; }
+  .signal-row { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid #21262d; }
+  .signal-row:last-child { border: none; }
+  .badge { padding: 4px 12px; border-radius: 12px; font-size: 12px; font-weight: bold; }
+  .badge-green { background: #2ea04333; color: #3fb950; }
+  .badge-yellow { background: #d2992233; color: #d29922; }
+  .badge-red { background: #da363333; color: #f85149; }
+  .footer { text-align: center; color: #484f58; font-size: 12px; margin-top: 30px; }
+  .check { color: #3fb950; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🚀 MiMo Crypto Signal Analyzer</h1>
+    <div class="sub">Powered by Xiaomi MiMo mimo-v2.5-pro Reasoning Model</div>
+    <div class="sub" style="margin-top:4px;">📡 Live Demo — May 18, 2026 10:57 UTC</div>
+  </div>
+
+  <div class="card">
+    <h2>⚙️ System Status</h2>
+    <div class="metric green">✅ Data Fetcher — Online</div>
+    <div class="metric green">✅ MiMo API — Connected</div>
+    <div class="metric green">✅ Telegram Bot — Active</div>
+    <div class="metric green">✅ Cron — Every 6h</div>
+    <div class="metric green">✅ VPS — Ubuntu 24.04</div>
+  </div>
+
+  <div class="card">
+    <h2>📊 Live Market Data (CoinGecko)</h2>
+    <pre>
+- **Bitcoin (BTC)**
+  Price: $76970
+  24h Change: -1.39%
+  Volume: $29.98B
+  Market Cap: $1.54T
+  24h Range: $76696 - $78506
+    </pre>
+  </div>
+
+  <div class="card">
+    <h2>🧠 MiMo Reasoning — Signal Results</h2>
+    <div class="signal-row">
+      <span>₿ Bitcoin (BTC)</span>
+      <span class="badge badge-yellow">HOLD 🟡</span>
+      <span>$76,970</span>
+    </div>
+    <div class="signal-row">
+      <span>⟠ Ethereum (ETH)</span>
+      <span class="badge badge-red">WEAK SELL 🔴</span>
+      <span>$2,119</span>
+    </div>
+    <div class="signal-row">
+      <span>◎ Solana (SOL)</span>
+      <span class="badge badge-yellow">HOLD 🟡</span>
+      <span>$84.80</span>
+    </div>
+    <div class="signal-row">
+      <span>♞ Binance Coin (BNB)</span>
+      <span class="badge badge-green">BUY DIP 🟢</span>
+      <span>$639</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>📱 Telegram Delivery</h2>
+    <div class="check">✓ Signal delivered to @Cranberies25199</div>
+    <div class="check">✓ Next analysis: 6 hours</div>
+  </div>
+
+  <div class="card">
+    <h2>📁 Project Structure</h2>
+    <pre>
+mimo-crypto-signal/
+├── main.py           ← Entry point
+├── data_fetcher.py   ← CoinGecko fetcher
+├── mimo_analyzer.py  ← MiMo reasoning
+├── config.py         ← API keys
+├── setup.sh          ← Install script
+├── README.md         ← Project docs
+└── output/           ← Analysis results
+    </pre>
+  </div>
+
+  <div class="footer">
+    Xiaomi MiMo Orbit 100T Application — AI Crypto Signal Analyzer
+  </div>
+</div>
+</body>
+</html>

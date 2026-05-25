@@ -1,0 +1,17 @@
+# MiMo Crypto Signal — Cron Schedule
+# Auto-generates analysis every 6 hours via Telegram
+
+# ─── INTERACTIVE MODE ───
+# Run manually with Telegram delivery:
+# cd /root/mimo-crypto-signal && python3 main.py --telegram
+
+# ─── CRON SETUP ───
+# Run every 6 hours (UTC):
+# 0 */6 * * * cd /root/mimo-crypto-signal && python3 main.py --telegram >> output/cron.log 2>&1
+
+# ─── HERMES CRON (managed) ───
+# hermes cron create \
+#   --name "mimo-crypto-signal" \
+#   --schedule "every 6h" \
+#   --prompt "Run crypto signal analysis and deliver to Telegram" \
+#   --deliver "telegram"
